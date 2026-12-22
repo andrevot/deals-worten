@@ -1,0 +1,126 @@
+{
+ "fnac": {
+  "robots_status": 403,
+  "sitemaps": [],
+  "disallow_sample": [],
+  "product_url": null
+ },
+ "darty": {
+  "robots_status": 200,
+  "sitemaps": [
+   "https://darty.pt/sitemap.xml"
+  ],
+  "disallow_sample": [
+   "/admin",
+   "/cart/",
+   "/*/cart/",
+   "/buy/",
+   "/checkout",
+   "/*/checkout",
+   "/checkouts/",
+   "/*/checkouts/",
+   "/orders",
+   "/*/orders",
+   "/account",
+   "/*/account",
+   "/70326845580",
+   "/cdn/wpm/*.js",
+   "/services",
+   "/sf_*",
+   "/.well-known/shopify/monorail",
+   "/cart.js",
+   "/*/cart.js",
+   "/recommendations/products",
+   "/*/recommendations/products",
+   "/collections/*sort_by*",
+   "/*/collections/*sort_by*",
+   "/collections/*+*",
+   "/collections/*%2B*"
+  ],
+  "product_url": "https://www.darty.pt/products/computador-portatil-hp-15-fc1018npx-15-6-amd-ryzen-5-7520u-8gb-512gb-ssd-0826581252801",
+  "robots_allows_product": true,
+  "product_status": 200,
+  "product_bytes": 631340,
+  "blocked_marks": [
+   "captcha"
+  ],
+  "ld_json": true,
+  "price_in_html": true,
+  "stock_words": [
+   "instock",
+   "outofstock",
+   "disponível",
+   "esgotado",
+   "loja"
+  ]
+ },
+ "radiopopular": {
+  "robots_status": 200,
+  "sitemaps": [
+   "https://s3-0-prd.radiopopular.pt/lojae26-files/sitemaps/sitemap.xml"
+  ],
+  "disallow_sample": [],
+  "child_sitemap": "https://s3-0-prd.radiopopular.pt/lojae26-files/sitemaps/sitemap-paginas.xml",
+  "sitemap_urls_seen": 66,
+  "product_url": "https://www.radiopopular.pt/microsite/regresso-as-aulas-2026",
+  "robots_allows_product": true,
+  "product_status": 200,
+  "product_bytes": 1106296,
+  "blocked_marks": [],
+  "ld_json": true,
+  "price_in_html": false,
+  "stock_words": [
+   "instock",
+   "levantamento",
+   "loja"
+  ]
+ },
+ "pcdiga": {
+  "robots_status": 200,
+  "sitemaps": [],
+  "disallow_sample": [
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/",
+   "/"
+  ],
+  "product_url": "https://www.pcdiga.com/imagem-e-som/monitores/monitores/monitor-aoc-gaming-25g4zr-fast-ips-w-led-24-5-fhd-16-9-260hz-oc-vesa-adaptive-sync-25g4zr-4038986143462",
+  "robots_allows_product": true,
+  "product_status": 403,
+  "product_bytes": 5866,
+  "blocked_marks": [
+   "just a moment",
+   "cf_chl"
+  ],
+  "ld_json": false,
+  "price_in_html": false,
+  "stock_words": []
+ },
+ "kuantokusta": {
+  "robots_status": 403,
+  "sitemaps": [],
+  "disallow_sample": [],
+  "product_url": null
+ }
+}
